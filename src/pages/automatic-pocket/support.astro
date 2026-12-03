@@ -5,37 +5,47 @@ import SupportEmail from "../../components/SupportEmail.astro";
 
 <AutomaticPocketLayout
   title="Support"
-  description="Playing along with Automatic Pocket, setting up Score my timing, how the score works, and fixes for common problems."
+  description="Playing along with Automatic Pocket's band, building progressions and beats, setting up Score my timing, how the score works, and fixes for common problems."
 >
   <p>
-    Questions, bugs or ideas: email <SupportEmail />. If it's about scoring, say which headphones
-    you use.
+    Questions, bugs or ideas: email <SupportEmail />, or use Send feedback in Audio setup. If it's
+    about scoring, say which headphones you use.
   </p>
 
   <h2>Playing along</h2>
   <ol class="list-decimal">
     <li>
-      <strong>Pick a beat and a tempo.</strong> Tap the beat's name on the home screen to see all 36,
-      and tap one to hear a few bars. Drag the tempo, use − and +, or tap Tap in time.
+      <strong>Pick a beat.</strong> Tap the drums row on the home screen to open Drums, and tap a beat
+      to hear a few bars. The drummer, at the top of the same sheet, sets how often it plays a fill,
+      whether it switches the beat up every 8 or 16 bars, whether it drops out, and whether it holds
+      the tempo.
     </li>
     <li>
-      <strong>Press Play.</strong> After a count-in the drums play until you press Stop. The speaker
+      <strong>Add the chords.</strong> Turn on the switch on the chords row. Tap the row to pick a
+      progression and a key, and, under Sound, a guitar or piano, the guitar's tone and how it plays.
+    </li>
+    <li>
+      <strong>Set the tempo.</strong> Drag the number, use − and +, or tap Tap in time.
+    </li>
+    <li>
+      <strong>Press Play.</strong> After a count-in the band plays until you press Stop. The speaker
       is fine; headphones are fine too.
     </li>
     <li>
-      <strong>Change things while it plays.</strong> Tap the beat's name to switch beats, the line
-      under it to change what the drummer does, and − or + for the tempo. The new drums pick up on
-      the same beat of the same bar.
+      <strong>Change things while it plays.</strong> Tap the progression or the beat at the top of the
+      screen to pick another, the Guitar (or Piano) and Drums buttons to take either one out or bring
+      it back, and − or + for the tempo. Pause holds the band: Play carries on from that bar, or tap
+      another bar to start there.
     </li>
     <li>
-      <strong>Set up the drummer.</strong> The Fills, Drops out and Tempo drift tiles on the home
-      screen open The drummer: how often it fills and for how long, whether it switches to a B
-      section every 8 or 16 bars, whether it drops out, and whether it holds the tempo.
+      <strong>Build your own progressions.</strong> In Chords, tap New under Yours. Add bars with
+      + Bar, and give each one a root and a chord type; a bar can hold two chords. Transpose moves the
+      whole song up or down a half step at a time. Tap Save.
     </li>
     <li>
-      <strong>Make your own beats.</strong> Tap New beat under My beats, or press and hold a built-in
-      beat to start from a copy. Tap the grid to place hits; choose Ghost, Normal or Accent first
-      for how hard. The beat loops while you draw. Tap Save.
+      <strong>Make your own beats.</strong> In Drums, tap New beat under My beats, or press and hold any
+      beat to start from a copy. Tap the grid to place hits; choose Ghost, Normal or Accent first for
+      how hard. The beat loops while you draw. Tap Save.
     </li>
   </ol>
 
@@ -55,7 +65,8 @@ import SupportEmail from "../../components/SupportEmail.astro";
       screen to open Audio setup. Don't wear the headphones for this: hold an earbud (or press a
       headphone cup) right against the bottom of the phone, where the mic is, at medium volume. Tap
       Calibrate and keep still while it plays clicks. Each pair of headphones keeps its own
-      calibration, so do this once for each.
+      calibration, so do this once for each. With Bluetooth headphones, Score my timing asks you to
+      calibrate before your first take.
     </li>
     <li>
       <strong>Check the mic.</strong> In Audio setup, tap Start mic check and play a few notes. Set
@@ -68,7 +79,7 @@ import SupportEmail from "../../components/SupportEmail.astro";
     </li>
     <li>
       <strong>Start a take.</strong> Tap Score my timing, pick a practice program or set the feel and
-      length yourself, and tap Start. A scored take plays the beat as written: no fills and no
+      length yourself, and tap Start. A scored take plays the drums on their own: no chords, fills or
       switch-ups.
     </li>
   </ol>
@@ -95,6 +106,12 @@ import SupportEmail from "../../components/SupportEmail.astro";
   <p>
     Check the volume, and whether the sound is going to headphones or a Bluetooth speaker you
     forgot was connected.
+  </p>
+
+  <h3>I can't hear the guitar or piano</h3>
+  <p>
+    Check the switch on the chords row on the home screen, or, while it plays, the Guitar (or Piano)
+    button above the tempo. A scored take never plays the chords.
   </p>
 
   <h3>The drums play on the phone speaker, not my Bluetooth headphones</h3>
@@ -150,6 +167,10 @@ import SupportEmail from "../../components/SupportEmail.astro";
   <p>
     Drum samples from <a href="https://drumgizmo.org/wiki/doku.php?id=kits:drskit">DRSKit</a> by the
     DrumGizmo team and Jes Eiler of DRSDrums, used under
-    <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+    <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Piano samples from the
+    Salamander Grand Piano V3 by Alexander Holm, used under
+    <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Guitar samples from
+    Shinyguitar by Karoryfer Samples, released under
+    <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.
   </p>
 </AutomaticPocketLayout>

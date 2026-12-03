@@ -1,60 +1,108 @@
 ---
 import AutomaticPocketLayout from "../../layouts/AutomaticPocketLayout.astro";
+
+const phone = "rounded-[1.6rem] shadow-[0_10px_30px_rgba(44,24,16,0.25)]";
 ---
 
 <AutomaticPocketLayout
   title="Automatic Pocket"
-  description="A drummer to practise bass with: 36 beats on a real kit, with fills, switch-ups and drop-outs. Pick a beat, press Play, and play."
+  description="A band to practise bass with: drums on a real kit and a guitar or piano playing the changes, with each chord shown on the bass neck. Pick a beat and a progression, press Play, and play."
 >
   <p class="font-[family-name:var(--font-display)] italic text-2xl leading-snug text-[color:var(--color-ink-soft)]">
-    A drummer to practise bass with. Pick a beat, press Play, and play.
+    A band to practise bass with. Pick a beat and a progression, press Play, and play.
   </p>
 
   <div class="grid grid-cols-2 gap-4 sm:gap-8 my-10">
     <figure class="!my-0">
-      <img
-        src="/images/automatic-pocket/drums.jpg"
-        width="640" height="1391"
-        alt="The drums playing: a Rock beat at 90 bpm, bar 12 of the A section, four beat lights, and the kick pattern with a line moving across it."
-        class="rounded-[1.6rem] shadow-[0_10px_30px_rgba(44,24,16,0.25)]"
-      />
-      <figcaption>While it plays: the bar you're in, and the kick pattern with a line moving in time.</figcaption>
+      <video
+        controls
+        playsinline
+        preload="metadata"
+        poster="/images/automatic-pocket/band-poster.jpg"
+        width="640" height="1392"
+        aria-label="The band playing a 12-bar blues in A on the Shuffle beat at 90 bpm: the count-in, then each chord as it comes, with its root, third and fifth on the bass neck."
+        class={`w-full h-auto ${phone}`}
+      >
+        <source src="/images/automatic-pocket/band.mp4" type="video/mp4" />
+      </video>
+      <figcaption>Sound on: a 12-bar blues in A, the Shuffle beat at 90, crunchy guitar. This is what you play along to.</figcaption>
     </figure>
     <figure class="!my-0">
       <img
-        src="/images/automatic-pocket/drummer.jpg"
-        width="640" height="1391"
-        alt="The drummer settings: plays a fill every 8 bars, half a bar, rock fills; switches it up every 8 bars with the kick staying; never drops out; holds the tempo steady."
-        class="rounded-[1.6rem] shadow-[0_10px_30px_rgba(44,24,16,0.25)]"
+        src="/images/automatic-pocket/chords.jpg"
+        width="640" height="1392"
+        alt="The Chords sheet: the sound (driven guitar strums), your own progressions, and the classics with a key picker set to A."
+        class={phone}
       />
-      <figcaption>The drummer: fills, switch-ups, drop-outs and tempo drift.</figcaption>
+      <figcaption>The chords: nine classics in any key, or build your own.</figcaption>
     </figure>
   </div>
 
   <h2>How it works</h2>
   <p>
-    Pick a beat, set the tempo and press Play. The drums are recorded on a real kit, and the
-    drummer behaves like one: a fill at the end of the phrase, a switch to the ride for the next
-    section, a crash on the way back in. Change the beat, the tempo or what the drummer's doing
-    while it plays, and it picks up on the same beat of the same bar. It works on the speaker or
-    in headphones, with nothing to set up.
+    Pick a beat and a progression, set the tempo and press Play. After a count-in, drums recorded on
+    a real kit come in, with a guitar or piano playing the changes. The screen shows the chord you're
+    on, the one coming next, and where its root, third and fifth sit on the bass neck.
+  </p>
+  <p>
+    The drummer plays like one: a fill at the end of the phrase, a switch-up for the next section,
+    and, if you want, a few bars out while you keep time on your own. Change the beat, the progression
+    or the tempo while it plays and the band carries on. Pause, and start again from any bar.
+  </p>
+  <p>
+    Turn the chords off and it's a drum machine. Turn the drums off and it's a guitar or piano to play
+    over. It works on the speaker or in headphones, with nothing to set up.
   </p>
 
+  <div class="grid grid-cols-2 gap-4 sm:gap-8 my-10">
+    <figure class="!my-0">
+      <img
+        src="/images/automatic-pocket/drums-sheet.jpg"
+        width="640" height="1392"
+        alt="The Drums sheet: the drummer's settings (fills every 8, drops out, steady), your own beats, and the built-in beats by style."
+        class={phone}
+      />
+      <figcaption>The drums: 39 beats, the drummer, and beats you draw yourself.</figcaption>
+    </figure>
+    <figure class="!my-0">
+      <img
+        src="/images/automatic-pocket/drops-out.jpg"
+        width="640" height="1392"
+        alt="Playing a 12-bar blues in A: the drums are out, back in 2 bars, while the guitar carries on."
+        class={phone}
+      />
+      <figcaption>The drums drop out for a few bars. You keep time.</figcaption>
+    </figure>
+  </div>
+
   <h2>What's in it</h2>
+  <h3>The drums</h3>
   <ul class="list-disc">
-    <li>36 beats: rock and pop, funk and soul, hip-hop and electronic, Latin and Caribbean, swing and shuffle, plus bare clicks for slow practice. Any tempo from 40 to 200.</li>
-    <li>Fills written for each style, every 4, 8 or 16 bars, half a bar or a whole one.</li>
-    <li>A B section every 8 or 16 bars, with the time moved to another cymbal and the kick kept or made busier.</li>
-    <li>A drummer who can drop out for a few bars while you keep time on your own, or drift the tempo for you to follow.</li>
+    <li>39 beats: rock and pop, punk, funk and soul, hip-hop and electronic, Latin and Caribbean, swing and shuffle, plus bare clicks for slow work. Any tempo from 40 to 240.</li>
+    <li>A drummer who fills at the end of the phrase, switches the beat up every 8 or 16 bars, drops out for a few bars while you keep time, or drifts the tempo for you to follow.</li>
     <li>Your own beats: draw one on a step grid with ten drums, straight or triplet, with ghost notes and accents, or start from a copy of a built-in beat.</li>
-    <li>Score my timing: put headphones on, play a note on every kick, and see how early or late each one was, which kicks you rush or drag, and a score for the take.</li>
   </ul>
+
+  <h3>The chords</h3>
+  <ul class="list-disc">
+    <li>Guitar or piano. The guitar plays clean, crunchy or driven, strums in the feel of the beat or one of 22 styles, or lets each chord ring.</li>
+    <li>Nine classic progressions in any key, from one chord to a jazz two-five-one, or build your own song bar by bar.</li>
+    <li>Each chord on screen as it comes, with its root, third and fifth on the neck and the next chord coming up.</li>
+  </ul>
+
+  <h3>Score my timing</h3>
+  <p>
+    Want a number? Put headphones on and play a note on every kick. The app listens through the
+    microphone and shows how early or late each note was, which kicks you rush or drag, and a score
+    for the take.
+  </p>
 
   <h2>What you need</h2>
   <p>
-    An iPhone or iPad. The drums play on the speaker or in headphones. To score your timing you also
-    need headphones (wired, USB-C or Bluetooth) and your bass through an amp or played unplugged near
-    the device. There's no account, and nothing leaves your device.
+    An iPhone or iPad. The band plays on the speaker or in headphones, and doesn't use the microphone.
+    To score your timing you also need headphones (wired, USB-C or Bluetooth) and your bass through an
+    amp, or played unplugged near the device. There's no account and no ads, and nothing leaves your
+    device.
   </p>
 
   <p class="marginalia">
