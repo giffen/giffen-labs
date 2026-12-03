@@ -89,5 +89,6 @@ Stick with the template.
 
 - Tailwind v4 plugin's vite types disagree with Astro's bundled vite.
   Cast to `any` in `astro.config.mjs` — runtime is fine.
-- No analytics, no tracking, no cookie banners. Site does not explain itself.
+- Vercel Web Analytics is on (Andrew, 2026-12-02: "i would love to get some tracking"): cookieless
+  page views in BaseLayout. No cookies, no cookie banners. Site does not explain itself.
 - No about page, no contact form, no "hire me" — those belong on giffen.me.
