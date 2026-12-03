@@ -85,7 +85,7 @@ The honest limits, as of today:
 
 ## Status
 
-On the App Store since November 2, 2026, for iPhone and iPad. It's free, with no account and no in-app purchases. [Get it on the App Store](https://apps.apple.com/app/automatic-pocket/id6759693937).
+On the App Store since November 2, 2026, for iPhone and iPad. It's free, with no account and no in-app purchases. [Get it on the App Store](https://apps.apple.com/app/automatic-pocket/id6759693937?pt=128545516&ct=website&mt=8).
 
 Version 4.0, the drum machine, came out on November 11, 2026, under the new name Automatic Pocket: Drum Machine. The app has more than 150 automated tests, including my own recorded takes as fixtures.
 
